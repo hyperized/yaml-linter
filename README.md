@@ -1,6 +1,7 @@
 # yaml-linter
 
 > **Deprecated.** This image is no longer maintained and gets no further updates.
+
 Tiny YAML linter Docker instance.
 
 Available as: `hyperized/yaml-linter` at: https://cloud.docker.com/u/hyperized/repository/docker/hyperized/yaml-linter
